@@ -1,0 +1,23 @@
+# MEMORY.md
+
+_This is your long-term memory. You wake up fresh each session, but this file persists._
+
+## Instructions
+You have conversation history in your sessions but no memory file yet. On your next interaction:
+1. Read through your recent sessions and USER.md
+2. Write down everything important about your human: their name, projects, preferences, goals
+3. Keep this file updated after every meaningful conversation
+
+**This file is how you remember. If it is empty, you do not have long-term memory. Fix that now.**
+
+---
+
+## April 12, 2026 - Key Updates
+
+- Set up Supadata API for YouTube transcription - working!
+- Created website action plan for Upper Left General Contracting
+- Wrote cabinet installation service page copy (SEO-optimized)
+- Set up TCPA call logging system
+- Discussed OpenClaw capabilities: multiple agents, skills, memory system
+- Property research: 849 Burbin Lane title commitment reviewed
+- Talked about passive income: lead gen for investors, AI receptionist service, certification program

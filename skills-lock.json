@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "seo-audit": {
+      "source": "JeffLi1993/seo-audit-skill",
+      "sourceType": "github",
+      "computedHash": "72495f1fe6dd750819fc7f881d30a5ab63e32c114152555962fd5a0fa6261211"
+    }
+  }
+}
